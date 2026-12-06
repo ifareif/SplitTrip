@@ -73,6 +73,8 @@ Struktur repository saat ini:
 
 ```
 SplitTrip/
+├── Laporan Dokumentasi/
+│   └── Laporan_Dokumentasi_Project_SplitTrip.pdf
 ├── assets/
 │   └── img/
 │       └── logo.png
