@@ -1,0 +1,16 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Log and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
